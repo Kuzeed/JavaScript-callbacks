@@ -1,13 +1,10 @@
 import { heroes } from "../data/heroes";
 
-
 /**
  * 
  * @param {HTMLDivElement} element 
  */
 export const promisesComponent = ( element ) => {
-    
-
     const renderHero = ( hero ) => {
         element.innerHTML = hero.name;
     }
